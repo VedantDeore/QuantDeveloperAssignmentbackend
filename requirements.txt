@@ -1,0 +1,14 @@
+# Backend Dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+asyncpg==0.30.0
+python-dotenv==1.0.1
+numpy==2.2.1
+pandas==2.2.3
+statsmodels==0.14.4
+scipy==1.15.0
+scikit-learn==1.6.0
+pydantic==2.10.3
+python-multipart==0.0.20
+aiofiles==24.1.0
